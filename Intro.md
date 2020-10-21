@@ -1,1 +1,0 @@
-# YOLOv2 코드를 이용하였기 때문에 YOLOv2 논문 중 Better, Faster 부분에 대해서 설명하도록 하겠습니다.
